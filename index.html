@@ -131,7 +131,7 @@
         display: flex;
         justify-content: space-between;
       }
-      
+
       .nav-logo-toggle {
         margin-left: 24px;
       }
@@ -404,6 +404,7 @@
         border-radius: 50%;
         flex-shrink: 0;
       }
+
       @keyframes marquee {
         from {
           transform: translateX(0);
@@ -1085,10 +1086,10 @@
     <!-- ─── Navigation ──────────────────────────────────────── -->
     <nav id="navbar">
       <div class="nav-logo-container">
-      <a href="#" class="nav-logo" aria-label="Katie Shideler home"
-        >KS<em>.</em></a
-      >
-      <a id="themeToggle" class="theme-toggle nav-logo-toggle">☀️</a>
+        <a href="#" class="nav-logo" aria-label="Katie Shideler home"
+          >KS<em>.</em></a
+        >
+        <a id="themeToggle" class="theme-toggle nav-logo-toggle">☀️</a>
       </div>
       <ul class="nav-links" role="list">
         <li><a href="#about">About</a></li>
@@ -1097,13 +1098,13 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-        
-          <a
-            href="mailto:shidelerk@gmail.com"
-            class="nav-cta"
-            aria-label="Contact Katie"
-            >Let's Talk →</a
-          >
+
+      <a
+        href="mailto:shidelerk@gmail.com"
+        class="nav-cta"
+        aria-label="Contact Katie"
+        >Let's Talk →</a
+      >
     </nav>
 
     <!-- ─── Hero ────────────────────────────────────────────── -->
@@ -1170,6 +1171,9 @@
         <span class="mi">JavaScript<span class="mi-sep"></span></span>
         <span class="mi">HTML · CSS<span class="mi-sep"></span></span>
         <span class="mi">React Hook Form<span class="mi-sep"></span></span>
+        <span class="mi">Looker Studio<span class="mi-sep"></span></span>
+        <span class="mi">Google Analytics 4<span class="mi-sep"></span></span>
+
         <span class="mi">React<span class="mi-sep"></span></span>
         <span class="mi">TypeScript<span class="mi-sep"></span></span>
         <span class="mi">Next.js<span class="mi-sep"></span></span>
@@ -1181,6 +1185,8 @@
         <span class="mi">JavaScript<span class="mi-sep"></span></span>
         <span class="mi">HTML · CSS<span class="mi-sep"></span></span>
         <span class="mi">React Hook Form<span class="mi-sep"></span></span>
+        <span class="mi">Looker Studio<span class="mi-sep"></span></span>
+        <span class="mi">Google Analytics 4<span class="mi-sep"></span></span>
       </div>
     </div>
 
@@ -1194,7 +1200,7 @@
             <div class="stat-desc">GPA — College<br />of Wooster</div>
           </div>
           <div class="stat reveal d1">
-            <div class="stat-num">2<sup>+</sup></div>
+            <div class="stat-num">3<sup>+</sup></div>
             <div class="stat-desc">Internship<br />Positions</div>
           </div>
           <div class="stat reveal d2">
@@ -1212,16 +1218,19 @@
             Building interfaces that <em>feel</em> as good as they look.
           </h2>
           <p class="reveal d1">
-            Frontend developer with a Mathematics &amp; Physics background from
+            Frontend software engineer with a Mathematics &amp; Physics background from
             The College of Wooster. I bring analytical rigour to UI development
             — creating component-driven, API-integrated applications with a
             sharp eye for detail and user experience.
           </p>
           <p class="reveal d2">
-            With hands-on internship experience at Skinstric AI and Frontend
-            Simplified, I've shipped real-world features: camera integrations,
-            Stripe payment flows, audio players, and data-driven UIs — all built
-            for performance, accessibility, and polish.
+            My professional experience includes working for Drop the Laces
+            developing a production e-commerce platform using React, TypeScript,
+            and Firebase, as well as designing a business analytics dashboard in
+            Looker Studio powered by Google Analytics 4 and Firebase. I've
+            shipped real-world features: camera integrations, Stripe payment
+            flows, audio players, and data-driven UIs — all built for
+            performance, accessibility, and polish.
           </p>
           <div class="interests reveal d3">
             <div class="interests-title">Outside the editor</div>
@@ -1244,6 +1253,43 @@
       <div class="exp-list">
         <article class="exp-item reveal">
           <span class="exp-n" aria-hidden="true">01</span>
+          <div>
+            <h3 class="exp-company">Drop the Laces</h3>
+            <p class="exp-role">Software Engineer · Cleveland</p>
+            <ul
+              class="exp-bullets"
+              aria-label="Responsibilities at Drop the Laces"
+            >
+              <li>
+                Develop and maintain the company's customer-facing web platform
+                using React, TypeScript, and Firebase
+              </li>
+              <li>
+                Designed and built an internal analytics dashboard in Looker
+                Studio, connecting Google Analytics 4 data through Firebase to
+                provide real-time business insights
+              </li>
+              <li>
+                Integrated frontend components with Firebase services for
+                authentication, database interactions, and dynamic application
+                state
+              </li>
+              <li>
+                Collaborate directly with stakeholders to implement new
+                features, improve user experience, and support ongoing product
+                development
+              </li>
+              <li>
+                Build reusable React components and responsive interfaces while
+                maintaining scalable, maintainable code
+              </li>
+            </ul>
+          </div>
+          <div class="exp-date">Jun 2026<br />— Present</div>
+        </article>
+
+        <article class="exp-item reveal">
+          <span class="exp-n" aria-hidden="true">02</span>
           <div>
             <h3 class="exp-company">Skinstric AI</h3>
             <p class="exp-role">Frontend Developer Intern · Remote</p>
@@ -1277,34 +1323,6 @@
         </article>
 
         <article class="exp-item reveal">
-          <span class="exp-n" aria-hidden="true">02</span>
-          <div>
-            <h3 class="exp-company">Frontend Simplified</h3>
-            <p class="exp-role">
-              Frontend Developer Intern · NFT Marketplace · Remote
-            </p>
-            <ul
-              class="exp-bullets"
-              aria-label="Responsibilities at Frontend Simplified — NFT"
-            >
-              <li>Built a mock NFT marketplace using React and CSS</li>
-              <li>
-                Fetched and displayed API data for usernames, prices, and
-                artwork listings
-              </li>
-              <li>
-                Implemented countdown timers for time-sensitive NFT listings
-              </li>
-              <li>
-                Added loading states, UI animations, and a dynamic carousel for
-                smoother user interactions
-              </li>
-            </ul>
-          </div>
-          <div class="exp-date">Oct 2025<br />— Nov 2025</div>
-        </article>
-
-        <article class="exp-item reveal">
           <span class="exp-n" aria-hidden="true">03</span>
           <div>
             <h3 class="exp-company">Frontend Simplified</h3>
@@ -1335,6 +1353,34 @@
             </ul>
           </div>
           <div class="exp-date">Sep 2025<br />— Oct 2025</div>
+        </article>
+
+        <article class="exp-item reveal">
+          <span class="exp-n" aria-hidden="true">04</span>
+          <div>
+            <h3 class="exp-company">Frontend Simplified</h3>
+            <p class="exp-role">
+              Frontend Developer Intern · NFT Marketplace · Remote
+            </p>
+            <ul
+              class="exp-bullets"
+              aria-label="Responsibilities at Frontend Simplified — NFT"
+            >
+              <li>Built a mock NFT marketplace using React and CSS</li>
+              <li>
+                Fetched and displayed API data for usernames, prices, and
+                artwork listings
+              </li>
+              <li>
+                Implemented countdown timers for time-sensitive NFT listings
+              </li>
+              <li>
+                Added loading states, UI animations, and a dynamic carousel for
+                smoother user interactions
+              </li>
+            </ul>
+          </div>
+          <div class="exp-date">Oct 2025<br />— Nov 2025</div>
         </article>
       </div>
     </section>
@@ -1581,6 +1627,8 @@
             <span class="sk-item" role="listitem">GitHub</span>
             <span class="sk-item" role="listitem">Stripe</span>
             <span class="sk-item" role="listitem">VS Code</span>
+            <span class="sk-item" role="listitem">Looker Studio</span>
+            <span class="sk-item" role="listitem">Google Analytics 4</span>
           </div>
         </div>
       </div>
@@ -1644,7 +1692,11 @@
         <span class="soc-sep" aria-hidden="true"></span>
         <a href="tel:+14123989127" class="soc-link">+1 (412) 398 9127</a>
         <span class="soc-sep" aria-hidden="true"></span>
-        <a href="resumeFES.pdf" class="soc-link" target="_blank" rel="noopener"
+        <a
+          href="resumeSoftware.pdf"
+          class="soc-link"
+          target="_blank"
+          rel="noopener"
           >Resume ↗</a
         >
       </nav>
